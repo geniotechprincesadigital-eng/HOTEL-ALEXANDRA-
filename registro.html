@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro Cliente</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+input, select {
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+}
+
+button {
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏨 Registro de Clientes - Hotel Alexandra</h1>
+
+<form method="POST">
+
+    <input name="nombre" placeholder="Nombre" required><br>
+
+    <input name="email" placeholder="Email" required><br>
+
+    <input name="telefono" placeholder="Teléfono" required><br>
+
+    <select name="pais">
+        <option>Colombia</option>
+        <option>Jamaica 🇯🇲</option>
+        <option>Estados Unidos</option>
+        <option>España</option>
+    </select><br>
+
+    <input name="ciudad" placeholder="Ciudad / Isla"><br>
+
+    <button type="submit">Registrar</button>
+
+</form>
+
+</body>
+</html>

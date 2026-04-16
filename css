@@ -1,0 +1,118 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+
+.btn {
+    padding: 14px 30px;
+    background: linear-gradient(45deg, gold, orange);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* 🔥 EFECTO HOVER */
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.5);
+}
+
+/* 💥 ANIMACIÓN CONTINUA SUAVE */
+@keyframes floatButton {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0px); }
+}
+
+.btn {
+    animation: floatButton 3s infinite ease-in-out;
+}
+h1 {
+    font-size: 4rem;
+    text-shadow: 0 0 20px rgba(255,215,0,0.3);
+}
+
+h2 {
+    color: gold;
+}
+
+.btn {
+    padding: 14px 28px;
+    margin: 8px;
+    background: linear-gradient(45deg, #ff0000, #ff4d4d);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+/* ✨ efecto hover elegante */
+.btn:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(255,0,0,0.4);
+}
+
+/* 💡 brillo animado */
+.btn::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255,255,255,0.2);
+    transform: rotate(45deg);
+    transition: 0.5s;
+}
+
+.btn:hover::after {
+    left: 100%;
+}
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px;
+    width: 260px;
+    display: inline-block;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* 💥 efecto flotante */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.section {
+    animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

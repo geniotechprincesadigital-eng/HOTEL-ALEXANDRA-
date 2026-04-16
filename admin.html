@@ -1,0 +1,63 @@
+<h1>📊 Reservas del Hotel</h1>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Habitación</th>
+        <th>Noches</th>
+        <th>Total</th>
+    </tr>
+
+    {% for r in reservas %}
+    <tr>
+        <td>{{ r.id }}</td>
+        <td>{{ r.nombre }}</td>
+        <td>{{ r.habitacion }}</td>
+        <td>{{ r.noches }}</td>
+        <td>{{ r.total }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Admin Hotel Alexandra</title>
+
+<style>
+body {
+    background: #0a0a0a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: gold;
+}
+
+.card {
+    background: #111;
+    border: 1px solid gold;
+    margin: 10px auto;
+    padding: 15px;
+    width: 60%;
+    border-radius: 10px;
+    text-align: left;
+}
+</style>
+</head>
+
+<body>
+
+<h1>👑 Panel de Administrador</h1>
+
+{% for r in reservas %}
+<div class="card">
+    {{ r }}
+</div>
+{% endfor %}
+
+</body>
+</html>

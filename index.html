@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Hotel Alexandra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle, #1a1a1a, #000);
+    color: white;
+}
+
+/* TIPOGRAFÍA */
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* BOTONES */
+.btn {
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+    margin: 5px;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* SECCIONES */
+.section {
+    padding: 60px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+/* PRECIOS */
+.price {
+    color: gold;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>🏨 Hotel Alexandra</h1>
+        <p>Lujo, tecnología e inteligencia artificial en Colombia</p>
+
+        <a href="#habitaciones"><button class="btn">Ver habitaciones</button></a>
+        <a href="/reservas"><button class="btn">Reservar</button></a>
+        <a href="/registro"><button class="btn">Registro</button></a>
+    </div>
+</div>
+
+<!-- SOBRE EL HOTEL -->
+<div class="section">
+    <h2>🌍 Sobre el Hotel</h2>
+
+    <p>
+        Hotel Alexandra es un hotel de lujo en Colombia que combina elegancia, tecnología e inteligencia artificial.
+    </p>
+
+    <p>
+        🌐 Servicio bilingüe (español e inglés) para huéspedes nacionales e internacionales.
+    </p>
+
+    <p>
+        🍽️ Gastronomía colombiana e internacional con platos típicos y experiencia gourmet de alto nivel.
+    </p>
+
+    <p>
+        💑 Espacios exclusivos para parejas, con ambientes románticos, privacidad y decoración premium.
+    </p>
+</div>
+
+</body>
+</html>
+
+<!-- PRECIOS HOTEL LUJO -->
+<div class="section">
+    <h2>💎 Precios de un hotel de lujo</h2>
+
+    <div class="cards">
+
+        <div class="card luxury">
+            <h3>💠 Habitación estándar de lujo</h3>
+            <p class="price">USD $200 – $600 por noche</p>
+            <p>Incluye: cama premium, desayuno, spa básico, buena ubicación</p>
+            <p>👉 Hoteles 5 estrellas normales en ciudades grandes</p>
+        </div>
+
+        <div class="card luxury">
+            <h3>💠 Suite de lujo</h3>
+            <p class="price">USD $500 – $1,500 por noche</p>
+            <p>Incluye: sala, jacuzzi, mejor vista, más espacio, servicio superior</p>
+            <p>👉 Aquí empieza el “lujo fuerte”</p>
+        </div>
+
+        <div class="card luxury">
+            <h3>💠 Suite presidencial</h3>
+            <p class="price">USD $1,500 – $10,000+ por noche</p>
+            <p>Puede llegar hasta $30,000 por noche en hoteles ultra exclusivos</p>
+            <p>Incluye:</p>
+            <ul>
+                <li>mayordomo personal</li>
+                <li>habitaciones gigantes</li>
+                <li>comida gourmet privada</li>
+                <li>máxima privacidad</li>
+            </ul>
+        </div>
+
+        <div class="card luxury">
+            <h3>💠 Ultra lujo extremo</h3>
+            <p class="price">$5,000 – $40,000 por noche</p>
+            <p>Solo en hoteles icónicos del mundo</p>
+            <p>👉 Más experiencia que habitación</p>
+        </div>
+
+    </div>
+</div>
+
+<style>
+/* TARJETAS LUJO */
+.luxury {
+    background: linear-gradient(145deg, #111, #1a1a1a);
+    border: 1px solid gold;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* EFECTO HOVER ELEGANTE */
+.luxury:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px gold;
+}
+
+/* TITULOS */
+.luxury h3 {
+    color: gold;
+    font-size: 1.4rem;
+}
+
+/* PRECIO GRANDE */
+.price {
+    color: gold;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+</style>
+
+<!-- HABITACIONES -->
+<div class="section rooms-section">
+    <h2>🏨 Habitaciones del Hotel Alexandra</h2>
+    <p class="subtitle">Descubre el lujo, la comodidad y la arquitectura premium de cada espacio</p>
+
+    <div class="rooms">
+
+        <div class="room-card">
+            <div class="room-img"></div>
+            <h3>🛏️ Habitación Deluxe</h3>
+            <p>Cama king, iluminación cálida, vista panorámica de la ciudad.</p>
+            <span class="tag">Desde $200 USD</span>
+            <button class="btn-room">Ver más</button>
+        </div>
+
+        <div class="room-card">
+            <div class="room-img suite"></div>
+            <h3>🏙️ Suite Premium</h3>
+            <p>Sala privada, jacuzzi, ventanales de piso a techo.</p>
+            <span class="tag">Desde $600 USD</span>
+            <button class="btn-room">Ver más</button>
+        </div>
+
+        <div class="room-card">
+            <div class="room-img presi"></div>
+            <h3>💎 Suite Presidencial</h3>
+            <p>Máximo lujo, mayordomo personal y diseño exclusivo.</p>
+            <span class="tag">Desde $2,000 USD</span>
+            <button class="btn-room">Ver más</button>
+        </div>
+
+    </div>
+</div>
+
+<style>
+.rooms-section {
+    background: radial-gradient(circle, #0a0a0a, #000);
+    padding: 80px 40px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 40px;
+}
+
+/* GRID DE HABITACIONES */
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* TARJETA */
+.room-card {
+    background: linear-gradient(145deg, #111, #1a1a1a);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* EFECTO LUJO */
+.room-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 0 30px gold;
+}
+
+/* IMAGEN SIMULADA */
+.room-img {
+    height: 160px;
+    border-radius: 12px;
+    background: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85') center/cover;
+    margin-bottom: 15px;
+}
+
+.room-img.suite {
+    background: url('https://images.unsplash.com/photo-1560448204-603b3fc33ddc') center/cover;
+}
+
+.room-img.presi {
+    background: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32') center/cover;
+}
+
+/* TEXTO */
+.room-card h3 {
+    color: gold;
+    font-size: 1.3rem;
+}
+
+.room-card p {
+    color: #ddd;
+    font-size: 0.95rem;
+}
+
+/* PRECIO */
+.tag {
+    display: inline-block;
+    margin: 10px 0;
+    color: gold;
+    font-weight: bold;
+}
+
+/* BOTÓN */
+.btn-room {
+    padding: 10px 18px;
+    background: gold;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-room:hover {
+    transform: scale(1.08);
+    background: #ffd700;
+}
+</style>
+<!-- HABITACIONES -->
+<div class="section rooms-section">
+    <h2>🏨 Habitaciones del Hotel Alexandra</h2>
+    <p class="subtitle">Descubre el lujo, la comodidad y la arquitectura premium de cada espacio</p>
+
+    <div class="rooms">
+
+        <div class="room-card">
+            <div class="room-img"></div>
+            <h3>🛏️ Habitación Deluxe</h3>
+            <p>Cama king, iluminación cálida, vista panorámica de la ciudad.</p>
+            <span class="tag">Desde $200 USD</span>
+            <button class="btn-room">Ver más</button>
+        </div>
+
+        <div class="room-card">
+            <div class="room-img suite"></div>
+            <h3>🏙️ Suite Premium</h3>
+            <p>Sala privada, jacuzzi, ventanales de piso a techo.</p>
+            <span class="tag">Desde $600 USD</span>
+            <button class="btn-room">Ver más</button>
+        </div>
+
+        <div class="room-card">
+            <div class="room-img presi"></div>
+            <h3>💎 Suite Presidencial</h3>
+            <p>Máximo lujo, mayordomo personal y diseño exclusivo.</p>
+            <span class="tag">Desde $2,000 USD</span>
+            <button class="btn-room">Ver más</button>
+        </div>
+
+    </div>
+</div>
+
+<style>
+.rooms-section {
+    background: radial-gradient(circle, #0a0a0a, #000);
+    padding: 80px 40px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 40px;
+}
+
+/* GRID DE HABITACIONES */
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* TARJETA */
+.room-card {
+    background: linear-gradient(145deg, #111, #1a1a1a);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* EFECTO LUJO */
+.room-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 0 30px gold;
+}
+
+/* IMAGEN SIMULADA */
+.room-img {
+    height: 160px;
+    border-radius: 12px;
+    background: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85') center/cover;
+    margin-bottom: 15px;
+}
+
+.room-img.suite {
+    background: url('https://images.unsplash.com/photo-1560448204-603b3fc33ddc') center/cover;
+}
+
+.room-img.presi {
+    background: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32') center/cover;
+}
+
+/* TEXTO */
+.room-card h3 {
+    color: gold;
+    font-size: 1.3rem;
+}
+
+.room-card p {
+    color: #ddd;
+    font-size: 0.95rem;
+}
+
+/* PRECIO */
+.tag {
+    display: inline-block;
+    margin: 10px 0;
+    color: gold;
+    font-weight: bold;
+}
+
+/* BOTÓN */
+.btn-room {
+    padding: 10px 18px;
+    background: gold;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-room:hover {
+    transform: scale(1.08);
+    background: #ffd700;
+}
+</style>
+
+<div class="section">
+
+    <h2>🏨 Hotel Alexandra – Villavicencio</h2>
+
+    <p>
+        ✨ Ubicado estratégicamente al lado del Aeropuerto Vanguardia en Villavicencio, Colombia.
+    </p>
+
+    <p>
+        💎 Hotel Alexandra es un hotel de lujo de alto nivel, diseñado para ofrecer una experiencia exclusiva,
+        elegante y moderna a nuestros huéspedes.
+    </p>
+
+    <p>
+        🌍 Reconocido por su arquitectura sofisticada, servicio personalizado y ambientes de máxima comodidad.
+    </p>
+
+    <p>
+        🍷 Ideal para viajeros exigentes, ejecutivos, turismo de lujo y experiencias premium en la ciudad.
+    </p>
+
+    <p>
+        🏆 Considerado uno de los hoteles más destacados de Villavicencio por su innovación, confort y atención.
+    </p>
+
+    <button class="btn">Reservar experiencia de lujo</button>
+
+</div>
+
+<div class="section">
+
+    <h2>🐆 Experiencia VIP – Black Panther</h2>
+
+    <p>
+        🖤 Slogan oficial del Hotel Alexandra: <strong>"Black Panther Experience"</strong>
+    </p>
+
+    <p>
+        💎 Una experiencia VIP inspirada en la elegancia, fuerza y exclusividad de la pantera negra.
+    </p>
+
+    <p>
+        ✨ Diseñada para huéspedes que buscan privacidad, lujo extremo y atención personalizada.
+    </p>
+
+    <p>
+        🏨 Ambientes oscuros, sofisticados y modernos que transmiten poder, calma y distinción.
+    </p>
+
+    <p>
+        🍷 Servicio premium 24/7, experiencias privadas y trato completamente exclusivo.
+    </p>
+
+    <button class="btn">Activar Experiencia VIP</button>
+
+</div>
+<form action="/reservar" method="POST">
+
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="email" name="email" placeholder="Email" required>
+
+    <select name="habitacion">
+        <option>Deluxe</option>
+        <option>Suite</option>
+        <option>Presidencial</option>
+    </select>
+
+    <button class="btn" type="submit">Reservar</button>
+</form>
